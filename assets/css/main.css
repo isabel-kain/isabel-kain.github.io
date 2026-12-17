@@ -9267,3 +9267,33 @@ input, select, textarea {
 			opacity: 0;
 		}
 
+
+/* Define row and column elements (for side-by-side images) */
+
+.row {
+  position: relative;
+  margin: -0.65rem 0 1.5rem 0;
+  display: flex;
+  flex: 33.33%;
+  /*flex-direction: row;*/
+  justify-content: center;
+  align-items: center;
+  text-align: left;
+  /*left: 10px;*/
+}
+
+.column {
+  flex: 33.33%;
+  padding: 5px;
+  /*flex-direction: row;*/
+  justify-content: center;
+  align-items: center;
+  text-align: center
+}
+
+/* Clear floats after image containers */
+.row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
